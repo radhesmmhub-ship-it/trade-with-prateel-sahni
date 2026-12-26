@@ -1,0 +1,239 @@
+profile.jpg
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gautam Kumar Jha Official</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- =========================================================
+       CONFIG — YAHAN APNI DETAILS BHAREIN
+       ========================================================= -->
+  <script>
+    window.LANDING_CONFIG = {
+      META_PIXEL_ID: "YOUR_PIXEL_ID_HERE",
+      TELEGRAM_FALLBACK_URL: "https://t.me/+YOUR_INVITE_LINK",
+      BACKEND_API_URL: "" // e.g. "https://your-tracker-backend.onrender.com"
+    };
+  </script>
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+
+    if (
+      window.LANDING_CONFIG.META_PIXEL_ID &&
+      window.LANDING_CONFIG.META_PIXEL_ID !== "YOUR_PIXEL_ID_HERE"
+    ) {
+      fbq('init', window.LANDING_CONFIG.META_PIXEL_ID);
+      fbq('track', 'PageView');
+    }
+  </script>
+  <!-- End Meta Pixel Code -->
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      font-family: 'Poppins', 'Noto Sans Devanagari', sans-serif;
+      background: linear-gradient(160deg, #e7f0fb 0%, #f3ecfb 52%, #e9c9f5 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px 14px;
+      color: #1f2430;
+    }
+    .card {
+      width: 100%;
+      max-width: 420px;
+      background: rgba(255, 255, 255, 0.92);
+      border-radius: 26px;
+      padding: 30px 22px 26px;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(84, 58, 130, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(8px);
+    }
+    .avatar-wrap {
+      width: 112px;
+      height: 112px;
+      margin: 0 auto 16px;
+      border-radius: 50%;
+      padding: 3px;
+      background: linear-gradient(135deg, #27ae60, #0088cc);
+      box-shadow: 0 8px 20px rgba(0, 136, 204, 0.22);
+      overflow: hidden;
+    }
+    .avatar-wrap img {
+      width: 100%; height: 100%;
+      object-fit: cover; border-radius: 50%; display: block;
+      background: #145a32;
+    }
+    .avatar-fallback {
+      width: 100%; height: 100%; border-radius: 50%;
+      background: linear-gradient(135deg, #1b5e20, #2e7d32);
+      color: #fff; display: flex; align-items: center; justify-content: center;
+      font-size: 32px; font-weight: 800; letter-spacing: 1px;
+    }
+    .brand-title {
+      font-size: 20px; font-weight: 800; letter-spacing: 0.2px;
+      color: #1c2230; line-height: 1.3; margin-bottom: 6px; text-transform: uppercase;
+    }
+    .experience { font-size: 13.5px; font-weight: 500; color: #4d5566; margin-bottom: 20px; }
+    .cta-btn {
+      display: flex; align-items: center; justify-content: center; gap: 10px;
+      width: 100%; padding: 15px 18px; border: none; border-radius: 999px;
+      background: linear-gradient(135deg, #0088cc 0%, #26a5e4 100%);
+      color: #ffffff; font-size: 15.5px; font-weight: 700; letter-spacing: 0.5px;
+      text-decoration: none; cursor: pointer;
+      box-shadow: 0 10px 24px rgba(0, 136, 204, 0.35);
+      transition: transform 0.18s ease, box-shadow 0.18s ease, opacity 0.18s ease;
+      margin-bottom: 22px;
+    }
+    .cta-btn:hover { transform: translateY(-2px); box-shadow: 0 14px 28px rgba(0, 136, 204, 0.42); }
+    .cta-btn:active { transform: translateY(0); }
+    .cta-btn.loading { opacity: 0.78; pointer-events: none; }
+    .cta-btn svg { width: 21px; height: 21px; flex-shrink: 0; }
+    .highlight-heading {
+      font-size: 13.5px; font-weight: 800; color: #d92d20;
+      letter-spacing: 0.4px; text-transform: uppercase; margin-bottom: 14px;
+    }
+    .features {
+      list-style: none; text-align: left; display: flex;
+      flex-direction: column; gap: 11px; margin-bottom: 22px; padding: 0 4px;
+    }
+    .features li {
+      font-size: 13.5px; line-height: 1.48; color: #2f3542;
+      display: flex; align-items: flex-start; gap: 8px;
+    }
+    .features li .icon { flex-shrink: 0; font-size: 15px; line-height: 1.35; }
+    .features li strong { color: #151922; font-weight: 700; }
+    .hindi-cta {
+      font-family: 'Noto Sans Devanagari', 'Poppins', sans-serif;
+      padding-top: 14px; border-top: 1px dashed #e2d8ee;
+    }
+    .hindi-cta .question { font-size: 16.5px; font-weight: 700; color: #b42318; margin-bottom: 6px; line-height: 1.45; }
+    .hindi-cta .sub { font-size: 13.5px; font-weight: 600; color: #363e4f; line-height: 1.45; }
+    .disclaimer { margin-top: 16px; font-size: 10.5px; color: #7c8596; line-height: 1.4; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="avatar-wrap">
+      <img
+        src="profile.jpg"
+        alt="Gautam Kumar Jha Official"
+        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+      />
+      <div class="avatar-fallback" style="display:none;">GJ</div>
+    </div>
+
+    <h1 class="brand-title">GAUTAM KUMAR JHA OFFICIAL 💸</h1>
+    <p class="experience">📊 Experience of 10+ years 🌟📊</p>
+
+    <button id="joinBtn" class="cta-btn" type="button">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.161c-.18 1.897-.962 6.502-1.359 8.627-.168.9-.5 1.201-.82 1.23-.697.064-1.226-.461-1.901-.903-1.056-.692-1.653-1.123-2.678-1.799-1.185-.781-.417-1.21.258-1.911.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.139-5.062 3.345-.479.329-.913.489-1.302.481-.428-.008-1.252-.241-1.865-.44-.751-.244-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.831-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635.099-.002.321.023.465.141.121.099.154.232.17.326.015.094.034.308.019.476z"/>
+      </svg>
+      <span id="joinBtnText">JOIN TELEGRAM 💬</span>
+    </button>
+
+    <h2 class="highlight-heading">💎 DAILY PROFIT GUARANTEE 💎</h2>
+
+    <ul class="features">
+      <li><span class="icon">📊</span><span><strong>Live Daily Trades</strong> – From my portfolio to yours!</span></li>
+      <li><span class="icon">🔥</span><span><strong>Exclusive Signals</strong> – Get the same trades I take!</span></li>
+      <li><span class="icon">💯</span><span><strong>High Accuracy</strong> – Consistent proven strategy!</span></li>
+      <li><span class="icon">⚡</span><span><strong>Real-Time Updates</strong> – Instant market alerts!</span></li>
+    </ul>
+
+    <div class="hindi-cta">
+      <p class="question">क्या आप ट्रेडिंग से पैसे कमाना चाहते हैं?</p>
+      <p class="sub">अगर हां तो दिए गए टेलीग्राम बटन पर दबाएं!</p>
+    </div>
+
+    <p class="disclaimer">
+      Disclaimer: Trading involves market risk. All updates are for educational purposes only.
+    </p>
+  </main>
+
+  <script>
+    function getCookie(name) {
+      const match = document.cookie.match(new RegExp('(^| )' + name + '=([^;]+)'));
+      return match ? decodeURIComponent(match[2]) : '';
+    }
+    function getQueryParam(name) {
+      return new URLSearchParams(window.location.search).get(name) || '';
+    }
+    function buildFbc() {
+      const existing = getCookie('_fbc');
+      if (existing) return existing;
+      const fbclid = getQueryParam('fbclid');
+      return fbclid ? 'fb.1.' + Date.now() + '.' + fbclid : '';
+    }
+    function trackClickOnce() {
+      if (sessionStorage.getItem('tg_click_sent')) return;
+      sessionStorage.setItem('tg_click_sent', '1');
+      if (typeof window.fbq === 'function' && window.LANDING_CONFIG.META_PIXEL_ID !== 'YOUR_PIXEL_ID_HERE') {
+        fbq('trackCustom', 'TelegramClick', { content_name: 'Gautam Kumar Jha Official' });
+      }
+    }
+
+    const joinBtn = document.getElementById('joinBtn');
+    const joinBtnText = document.getElementById('joinBtnText');
+
+    joinBtn.addEventListener('click', async function () {
+      trackClickOnce();
+      const backendUrl = (window.LANDING_CONFIG.BACKEND_API_URL || '').trim().replace(/\/+$/, '');
+      const fallbackUrl = window.LANDING_CONFIG.TELEGRAM_FALLBACK_URL;
+
+      if (!backendUrl) {
+        window.location.href = fallbackUrl;
+        return;
+      }
+
+      joinBtn.classList.add('loading');
+      joinBtnText.textContent = 'OPENING TELEGRAM...';
+
+      try {
+        const controller = new AbortController();
+        const timeoutId = setTimeout(() => controller.abort(), 5000);
+        const response = await fetch(backendUrl + '/api/create-link', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          signal: controller.signal,
+          body: JSON.stringify({
+            fbp: getCookie('_fbp'),
+            fbc: buildFbc(),
+            fbclid: getQueryParam('fbclid'),
+            event_source_url: window.location.href
+          })
+        });
+        clearTimeout(timeoutId);
+
+        if (response.ok) {
+          const data = await response.json();
+          if (data && data.invite_link) {
+            window.location.href = data.invite_link;
+            return;
+          }
+        }
+      } catch (err) {
+        console.warn('Tracker backend unavailable, using fallback link:', err);
+      }
+
+      window.location.href = fallbackUrl;
+    });
+  </script>
+</body>
+</html>
